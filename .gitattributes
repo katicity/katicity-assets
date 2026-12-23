@@ -1,0 +1,4 @@
+*.vpcf_c binary
+*.vtex_c binary
+*.png binary
+manifest.txt text eol=lf
